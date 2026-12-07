@@ -24,4 +24,4 @@ Home, Add Member, Members, Family Tree, About
    (Use VS Code Live Server if you want the XML loading on the About page to work.)
 
 ## Author
-Naman Arya, B.Tech CST, Section B
+Naman Arya, B.Tech Computer Science And Technology
