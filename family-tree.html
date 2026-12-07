@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Tree</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Family Tree</h1>
+    <p>View your family relationships</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="add-member.html">Add Member</a>
+    <a href="family-tree.html">Family Tree</a>
+    <a href="members.html">Members</a>
+    <a href="about.html">About</a>
+</nav>
+
+<main>
+    <section class="card">
+        <h2>My Family Tree</h2>
+        <p>See your family as a connected tree or as simple member cards.</p>
+
+        <div class="view-toggle" id="viewToggle">
+            <button type="button" class="view-btn" id="showTree">
+                🌳 Classic Tree
+            </button>
+            <button type="button" class="view-btn" id="showCards">
+                🗂️ Member Cards
+            </button>
+        </div>
+
+        <div id="emptyBox" class="empty-box" hidden>
+            <p>No family members found. Add members first,
+               or load a ready-made sample family.</p>
+            <a class="button" href="add-member.html">+ Add Family Member</a>
+            <button type="button" id="sampleBtn" class="secondary-btn">
+                Load Sample Family
+            </button>
+        </div>
+
+        <div id="treeWrap" class="tree-wrap">
+            <div id="treeCanvas" class="tree-canvas"></div>
+        </div>
+
+        <p id="treeHelp" class="hint">
+            A line between two people means husband and wife.
+            The line going down from a couple leads to their children.
+        </p>
+
+        <div id="cardView" class="member-list" hidden></div>
+    </section>
+</main>
+
+<footer>
+    <p>Digital Family Tree Creator</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

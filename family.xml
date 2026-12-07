@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE family [
+    <!ELEMENT family (person+)>
+    <!ELEMENT person (name, age, gender, relationship, spouse?, (parent, parent?)?)>
+    <!ATTLIST person id ID #REQUIRED>
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT age (#PCDATA)>
+    <!ELEMENT gender (#PCDATA)>
+    <!ELEMENT relationship (#PCDATA)>
+    <!ELEMENT spouse EMPTY>
+    <!ATTLIST spouse ref IDREF #REQUIRED>
+    <!ELEMENT parent EMPTY>
+    <!ATTLIST parent ref IDREF #REQUIRED>
+]>
+
+<family>
+
+    <person id="p1">
+        <name>Ramesh</name>
+        <age>72</age>
+        <gender>Male</gender>
+        <relationship>Grandfather</relationship>
+        <spouse ref="p2"/>
+    </person>
+
+    <person id="p2">
+        <name>Kamla</name>
+        <age>68</age>
+        <gender>Female</gender>
+        <relationship>Grandmother</relationship>
+        <spouse ref="p1"/>
+    </person>
+
+    <person id="p3">
+        <name>Sunita</name>
+        <age>46</age>
+        <gender>Female</gender>
+        <relationship>Daughter</relationship>
+        <spouse ref="p5"/>
+        <parent ref="p1"/>
+        <parent ref="p2"/>
+    </person>
+
+    <person id="p4">
+        <name>Meena</name>
+        <age>44</age>
+        <gender>Female</gender>
+        <relationship>Daughter</relationship>
+        <spouse ref="p6"/>
+        <parent ref="p1"/>
+        <parent ref="p2"/>
+    </person>
+
+    <person id="p5">
+        <name>Suresh</name>
+        <age>48</age>
+        <gender>Male</gender>
+        <relationship>Son in Law</relationship>
+        <spouse ref="p3"/>
+    </person>
+
+    <person id="p6">
+        <name>Rajesh</name>
+        <age>46</age>
+        <gender>Male</gender>
+        <relationship>Son in Law</relationship>
+        <spouse ref="p4"/>
+    </person>
+
+    <person id="p7">
+        <name>Aarav</name>
+        <age>22</age>
+        <gender>Male</gender>
+        <relationship>Grandson</relationship>
+        <parent ref="p3"/>
+        <parent ref="p5"/>
+    </person>
+
+    <person id="p8">
+        <name>Anaya</name>
+        <age>19</age>
+        <gender>Female</gender>
+        <relationship>Granddaughter</relationship>
+        <parent ref="p3"/>
+        <parent ref="p5"/>
+    </person>
+
+    <person id="p9">
+        <name>Rohan</name>
+        <age>26</age>
+        <gender>Male</gender>
+        <relationship>Grandson</relationship>
+        <spouse ref="p11"/>
+        <parent ref="p4"/>
+        <parent ref="p6"/>
+    </person>
+
+    <person id="p10">
+        <name>Diya</name>
+        <age>24</age>
+        <gender>Female</gender>
+        <relationship>Granddaughter</relationship>
+        <parent ref="p4"/>
+        <parent ref="p6"/>
+    </person>
+
+    <person id="p11">
+        <name>Priya</name>
+        <age>25</age>
+        <gender>Female</gender>
+        <relationship>Wife</relationship>
+        <spouse ref="p9"/>
+    </person>
+
+    <person id="p12">
+        <name>Kabir</name>
+        <age>2</age>
+        <gender>Male</gender>
+        <relationship>Great Grandchild</relationship>
+        <parent ref="p9"/>
+        <parent ref="p11"/>
+    </person>
+
+</family>

@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Family Tree</h1>
+    <p>About this project</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="add-member.html">Add Member</a>
+    <a href="family-tree.html">Family Tree</a>
+    <a href="members.html">Members</a>
+    <a href="about.html">About</a>
+</nav>
+
+<main>
+    <section class="card">
+        <h2>About the Website</h2>
+
+        <p>Digital Family Tree Creator is a website
+        developed as a Web Technology Lab project.</p>
+
+        <p>It helps users add family members, manage their
+        information and understand family relationships.</p>
+
+        <p>Husbands and wives can be connected, and a child can be
+        linked to both parents. The family is shown as a connected
+        tree or as simple member cards.</p>
+
+        <h3>Technologies Used</h3>
+
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>XML</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Sample XML Information</h2>
+        <p>The sample family is stored in <b>family.xml</b>
+        (with a DTD). People are linked using id, spouse and parent
+        references.</p>
+        <button id="loadXML">Load XML Data</button>
+        <div id="xmlData"></div>
+    </section>
+</main>
+
+<footer>
+    <p>Digital Family Tree Creator</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
