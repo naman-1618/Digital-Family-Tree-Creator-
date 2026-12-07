@@ -1,7 +1,7 @@
 # Digital Family Tree Creator
 
 A web application to create and visualise a family tree in the browser.
-Built for the Web Technology Lab (34261107), B.Tech CST.
+Built for Academic Purposes, B.Tech
 
 ## Features
 - Add, edit and delete family members (name, age, gender, relationship)
